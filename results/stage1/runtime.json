@@ -1,0 +1,31 @@
+{
+  "packages": {
+    "numpy": "1.26.4",
+    "xarray": "2026.7.0",
+    "zarr": "2.18.7",
+    "dask": "2026.8.0",
+    "gcsfs": "2026.8.0",
+    "fsspec": "2026.9.0",
+    "numcodecs": "0.15.2"
+  },
+  "operator_sha256": "0425140dcf7845602f2fdda4f1f6d3086ec355cf4e0a68f26000bc6303265462",
+  "hardware": "arm64",
+  "cuda_driver": null,
+  "deterministic_algorithms": true,
+  "cudnn_deterministic": false,
+  "cudnn_benchmark": false,
+  "matmul_precision": "highest",
+  "tf32_matmul": false,
+  "tf32_cudnn": true,
+  "cublas_workspace_config": null,
+  "cpu_threads": 8,
+  "python": "3.11.5",
+  "torch": "2.8.0",
+  "torch_harmonics_distribution": "torch-harmonics",
+  "torch_harmonics": "0.7.4",
+  "operator_source": "torch_harmonics.examples.models.sfno",
+  "operator_implementation": "SphericalFourierNeuralOperatorNet",
+  "source_sha256": "c277bc3ab44d0d65aa86ac02f4876150b3515c8e417d252f005ae7bd50075638",
+  "device_type": "mps",
+  "cuda_runtime": null
+}

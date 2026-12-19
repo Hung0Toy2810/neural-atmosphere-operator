@@ -1,22 +1,11 @@
 __pycache__/
-*.py[cod]
-.pytest_cache/
-.ruff_cache/
-.mypy_cache/
+*.pyc
 .venv/
-wandb/
-runs/
-*.log
-*.tmp
-*.partial/
-data/raw/
-
-# Large inference assets are distributed in GitHub Releases
-checkpoints/**/*.pt
-data/stats/*.npy
-data/static_forcing_0p5deg.npz
 .DS_Store
-**/.DS_Store
+data/dataset/
+data/stats_new/
+runs/
+results/rerun_stage1/
 
-# Local presentation notes
-*_Presentation_Notes.ipynb
+checkpoints/*.pt
+data/stats/time_means.npy
